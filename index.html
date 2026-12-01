@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lueurs : l'Archipel magique — jeu de puzzle pour Android</title>
+<meta name="description" content="Aligne les orbes, rallume les lanternes et illumine 20 îles magiques avec Lumi. Jeu de puzzle gratuit pour Android.">
+<link rel="icon" href="favicon.png">
+<meta property="og:title" content="Lueurs : l'Archipel magique">
+<meta property="og:description" content="Aligne les orbes, rallume les lanternes et illumine 20 îles magiques avec Lumi.">
+<meta property="og:image" content="img/banniere.jpg">
+<style>
+:root{--ink:#fff;--gold:#ffd27a;--violet:#6a3ce0}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:linear-gradient(180deg,#1a1050 0%,#3b2a8c 35%,#c45aa8 75%,#ffb38a 100%);min-height:100vh;line-height:1.55}
+a{color:var(--gold)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:12px;padding:18px 0}
+header img{width:44px;height:44px;border-radius:12px}
+header b{font-size:18px}
+.lang{margin-left:auto;display:flex;gap:6px}
+.lang button{font:inherit;font-weight:700;font-size:13px;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 12px;cursor:pointer}
+.lang button.on{background:var(--gold);color:#3a1a00;border-color:var(--gold)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:30px 0 50px}
+.hero img.icon{width:120px;height:120px;border-radius:28px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+h1{font-family:Georgia,serif;font-style:italic;font-size:clamp(34px,5vw,54px);line-height:1.1;margin:18px 0 12px;text-shadow:0 4px 18px rgba(0,0,0,.3)}
+.lead{font-size:19px;opacity:.95;max-width:520px}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:linear-gradient(180deg,#ffe17a,#ff8c2b);color:#4a1f00;font-weight:900;font-size:18px;padding:14px 26px;border-radius:999px;text-decoration:none;box-shadow:0 6px 0 #c0601a,0 12px 24px rgba(0,0,0,.3)}
+.soon{display:block;margin-top:10px;font-size:13px;opacity:.8}
+.phone{justify-self:center;width:min(300px,80vw);border-radius:34px;border:6px solid rgba(255,255,255,.9);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;padding-bottom:40px}
+.feat{background:rgba(20,10,60,.45);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:18px;backdrop-filter:blur(6px)}
+.feat i{font-style:normal;font-size:30px}
+.feat h3{margin:6px 0 4px;font-size:18px}
+.feat p{margin:0;font-size:15px;opacity:.9}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 40px;scroll-snap-type:x mandatory}
+.shots img{height:420px;border-radius:22px;border:4px solid rgba(255,255,255,.85);scroll-snap-align:start;flex:none}
+footer{background:rgba(20,10,60,.55);padding:24px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+[data-l]{display:none}
+html[lang=fr] [data-l=fr],html[lang=en] [data-l=en]{display:revert}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center}.lead{margin:0 auto}.shots img{height:340px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img src="img/icone.png" alt="">
+  <b>Lueurs</b>
+  <div class="lang"><button data-set="fr">FR</button><button data-set="en">EN</button></div>
+</header>
+
+<section class="hero">
+  <div>
+    <img class="icon" src="img/icone.png" alt="Icône Lueurs">
+    <h1>Lueurs : l'Archipel magique</h1>
+    <p class="lead" data-l="fr">La nuit est tombée sur l'Archipel des Lanternes. Avec Lumi, ta petite lanterne au grand cœur, aligne des orbes de lumière pour rallumer les lanternes et redonner vie à 20 îles enchantées.</p>
+    <p class="lead" data-l="en">Night has fallen over the Lantern Isles. With Lumi, a little lantern with a big heart, match orbs of light to relight the lanterns and bring 20 enchanted islands back to life.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.lueurs.archipel">▶ <span data-l="fr">Disponible sur Google Play</span><span data-l="en">Get it on Google Play</span></a>
+    <span class="soon" data-l="fr">Gratuit · Android</span>
+    <span class="soon" data-l="en">Free · Android</span>
+  </div>
+  <img class="phone" src="img/partie.jpg" alt="Capture du jeu">
+</section>
+
+<section class="feats">
+  <div class="feat"><i>🏮</i>
+    <h3 data-l="fr">Un puzzle lumineux</h3><h3 data-l="en">A glowing puzzle</h3>
+    <p data-l="fr">Aligne 3 orbes ou plus et rallume les lanternes cachées avant la fin des coups.</p>
+    <p data-l="en">Match 3 or more orbs and relight the hidden lanterns before you run out of moves.</p></div>
+  <div class="feat"><i>✨</i>
+    <h3 data-l="fr">Combos spectaculaires</h3><h3 data-l="en">Spectacular combos</h3>
+    <p data-l="fr">Crée des Phares, des Étoiles et des Éclipses, puis combine-les pour tout illuminer.</p>
+    <p data-l="en">Create Lighthouses, Stars and Eclipses, then combine them to light up the whole board.</p></div>
+  <div class="feat"><i>🏝</i>
+    <h3 data-l="fr">20 îles, 400 niveaux</h3><h3 data-l="en">20 islands, 400 levels</h3>
+    <p data-l="fr">Du Village de Noël à la Vallée des Dinosaures, rallume chaque bâtiment avec tes étincelles.</p>
+    <p data-l="en">From Christmas Village to Dinosaur Valley, relight every building with your sparks.</p></div>
+  <div class="feat"><i>🏆</i>
+    <h3 data-l="fr">Classement et succès</h3><h3 data-l="en">Leaderboard &amp; achievements</h3>
+    <p data-l="fr">Sauvegarde dans le cloud avec Google Play Jeux, grimpe au classement mondial et débloque des succès.</p>
+    <p data-l="en">Cloud save with Google Play Games, climb the world leaderboard and unlock achievements.</p></div>
+</section>
+
+<section class="shots">
+  <img src="img/carte.jpg" alt="Carte des îles" loading="lazy">
+  <img src="img/partie.jpg" alt="Partie en cours" loading="lazy">
+  <img src="img/victoire.jpg" alt="Victoire" loading="lazy">
+  <img src="img/ile.jpg" alt="Île à rallumer" loading="lazy">
+</section>
+</div>
+
+<footer><div class="wrap">
+  <span>© 2026 zaxteam</span>
+  <a href="privacy.html"><span data-l="fr">Politique de confidentialité</span><span data-l="en">Privacy policy</span></a>
+  <a href="mailto:zaxteam710@gmail.com">Contact : zaxteam710@gmail.com</a>
+</div></footer>
+
+<script>
+(function(){
+  var saved=null;try{saved=localStorage.getItem('lueurs-site-lang')}catch(e){}
+  var l=saved||((navigator.language||'fr').slice(0,2)==='fr'?'fr':'en');
+  function set(x){document.documentElement.lang=x;document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.set===x)});try{localStorage.setItem('lueurs-site-lang',x)}catch(e){}}
+  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.set)}});
+  set(l);
+})();
+</script>
+</body>
+</html>
